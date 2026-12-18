@@ -2,11 +2,34 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>W11C</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Battle Arena</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <p>Hello World!</p>
+
+    <header>
+        <h1>Pokémon Battle Arena</h1>
+    </header>
+
+    <main>
+        <h2>Choose Your Pokémon</h2>
+
+        <section id="pokemon-list"></section>
+
+        <a href="battle.html" id="resume-battle" hidden>
+            Resume Previous Battle
+        </a>
+    </main>
+
+    <footer>
+        <p>Pokémon Battle Simulator</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <script src="js/pokemon.js"></script>
+    <script src="js/app.js"></script>
+
 </body>
 </html>
