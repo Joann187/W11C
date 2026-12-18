@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Battle</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pokémon Battle Arena</h1>
+    </header>
+
+    <main>
+        <h2>Let the Battle Begin!</h2>
+
+        <section class="battle-arena">
+
+            <article class="pokemon-card">
+                <h3>Your Pokémon</h3>
+                <img id="user-image" alt="Your Pokemon">
+                <h2 id="user-name"></h2>
+
+                <p id="user-health"></p>
+
+                <div class="health-bar">
+                    <div id="user-health-bar"></div>
+                </div>
+            </article>
+
+            <article class="pokemon-card">
+                <h3>Enemy Pokémon</h3>
+                <img id="computer-image" alt="Enemy Pokemon">
+                <h2 id="computer-name"></h2>
+
+                <p id="computer-health"></p>
+
+                <div class="health-bar">
+                    <div id="computer-health-bar"></div>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="attack-section">
+            <h2>Choose Your Attack</h2>
+
+            <div id="attack-buttons"></div>
+
+            <p id="battle-message" aria-live="polite">
+                Choose an attack to begin!
+            </p>
+
+            <button id="restart-button">
+                Start New Battle
+            </button>
+
+            <a href="index.html">Back to Homepage</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Pokémon Battle Simulator</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <script src="js/battle.js"></script>
+
+</body>
+</html>
